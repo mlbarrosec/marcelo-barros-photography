@@ -1,0 +1,32 @@
+.cover_container {    
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 16px;
+    aspect-ratio: 1080 / 500;
+
+    .img {       
+        object-fit: cover;
+    }
+
+    .cover_text_container {
+        position: absolute;
+        top: 35%;
+        left: 60px;
+        transform: translateY(-50%);
+        z-index: 2;
+        color: #ffffff;
+
+        .cover_title {
+            color: #ffffff;
+            font-size: 38px;
+            font-family: var(--font-title), Georgia;
+        }
+
+        .cover_text {
+            color: #ffffff;
+            font-size: 16px;
+            font-family: var(--font-title);
+        }
+    }
+}

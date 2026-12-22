@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Marcelo Barros Photography
 
-## Getting Started
+Site pessoal para exibir uma seleção das minhas fotografias, construído com **Next.js**, **React** e **TypeScript**.
 
-First, run the development server:
+O projeto nasceu como um espaço para mostrar meu trabalho como fotógrafo e, ao mesmo tempo, como um projeto prático para aprofundar meus estudos em Next.js.
+
+## Tecnologias
+
+- [Next.js](https://nextjs.org/) (App Router)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- CSS global (`globals.css`)
+- `next/image` para otimização automática das imagens (formatos AVIF e WebP)
+
+## Funcionalidades
+
+- Galeria com as fotografias em destaque
+- Imagens otimizadas e responsivas, com carregamento rápido
+- Layout adaptado para desktop e mobile
+
+## Como rodar o projeto
+
+Pré-requisitos: [Node.js](https://nodejs.org/) instalado.
 
 ```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+# Entre na pasta do projeto
+cd seu-repositorio
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build de produção
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Estrutura do projeto
 
-To learn more about Next.js, take a look at the following resources:
+```
+├── app/          # Páginas e layouts
+├── public/       # Fotografias e arquivos estáticos
+├── next.config.ts
+└── ...
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Sobre as fotos
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Todas as fotografias exibidas neste site são de minha autoria. Por favor, não utilize, reproduza ou distribua as imagens sem a minha autorização.
 
-## Deploy on Vercel
+## Autor
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Marcelo Lopes de Barros**
+Desenvolvedor Front-End e fotógrafo amador

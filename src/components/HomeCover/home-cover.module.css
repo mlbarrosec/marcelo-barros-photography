@@ -30,3 +30,21 @@
         }
     }
 }
+
+@media (max-width: 768px) {
+    .cover_container {
+        
+        .cover_text_container {
+            top: 50%;
+            left: 25px;
+
+            .cover_title {
+                font-size: 22px;
+            }
+
+            .cover_text {
+                font-size: 12px;
+            }
+        }
+    }
+}

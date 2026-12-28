@@ -11,6 +11,7 @@ export default function HomeCover() {
                 height={500}
                 sizes="(max-width: 768px) 100vw, 1048px"  
                 quality={100}
+                loading="eager"
             />
             <div className={styles.cover_text_container}>
                 <h1 className={styles.cover_title}>Fotografia Por Amor.</h1>

@@ -58,6 +58,10 @@ npm start
 
 Todas as fotografias exibidas neste site são de minha autoria. Por favor, não utilize, reproduza ou distribua as imagens sem a minha autorização.
 
+## Cloudinary
+
+Minhas fotos serão armazenadas no cloudinary e tera um MS desenvolvido e Node e Type script que irão trazer as fotografias de lá, mantendo dessa forma uma manutenção e atualização mas dinâmica e fácil
+
 ## Autor
 
 **Marcelo Lopes de Barros**

@@ -18,7 +18,15 @@ const nextConfig: NextConfig = {
 
     // Reduzir as larguras ao que o layout realmente usa
     deviceSizes: [640, 828, 1080, 1920, 2560],
-    imageSizes: [64, 128, 256, 384]
+    imageSizes: [64, 128, 256, 384],
+
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+        pathname: "/y6rjr1va/**",
+      },
+    ]
   }
 };
 

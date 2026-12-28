@@ -2,12 +2,18 @@
 
 import HomeCover from "@/components/HomeCover/home-cover";
 import PhotoGrid from "@/components/PhotoGrid/photo-grid";
+import { Suspense } from 'react'
 
 export default function Home() {
   return (    
     <section className="container">      
       <HomeCover />
-      <PhotoGrid collection={'home'} variant={"colunas"} />
+
+      {/* O Suspense exibe o fallback enquanto o PhotoGrid aguarda a resolução dos dados assíncronos. */}
+      <Suspense fallback={<p>Carregando as fotos...</p>}>
+        <PhotoGrid tag={'home'} />      
+      </Suspense>
+      
     </section>    
   );
 }
